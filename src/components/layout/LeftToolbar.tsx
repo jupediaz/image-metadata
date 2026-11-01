@@ -1,6 +1,7 @@
 'use client';
 
 import { type EditorTool } from './EditorShell';
+import { WebVersion } from '@/components/WebVersion';
 
 interface LeftToolbarProps {
   activeTool: EditorTool;
@@ -121,6 +122,11 @@ export default function LeftToolbar({
           <span className="text-[10px] text-[#858585]">{brushSize}</span>
         </div>
       )}
+
+      {/* Versión al pie del menú lateral (la app no tiene login) */}
+      <div className="mt-auto w-full overflow-hidden px-0.5 break-all text-[#858585]">
+        <WebVersion />
+      </div>
     </div>
   );
 }

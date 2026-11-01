@@ -5,6 +5,8 @@ services:
   # vez y Docker reparte las resoluciones entre todos.
   image-metadata-app:
     build:
+      args:
+        GIT_SHA: ${GIT_SHA:-unknown}
       context: .
       dockerfile: Dockerfile
     restart: unless-stopped
